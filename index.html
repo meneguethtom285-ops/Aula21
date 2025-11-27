@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<!-- 
+    ESTA LINHA diz ao navegador que estamos usando HTML5.
+-->
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <!--
+        charset="UTF-8" garante que acentos (á, é, ç) funcionem normalmente.
+    -->
+
+    <title>Exemplos detalhados de HTML + CSS</title>
+
+    <!-- 
+        Aqui conectamos este arquivo HTML ao STYLE.CSS.
+        É assim que se usa CSS externo.
+    -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TÍTULO PRINCIPAL DA PÁGINA -->
+<h1>Exemplos de HTML + CSS (Explicado passo a passo)</h1>
+
+<p>
+    Nesta página vamos demonstrar como:<br>
+    - aumentar tamanho da fonte;<br>
+    - mudar cor dos links;<br>
+    - melhorar contraste;<br>
+    - criar containers usando Flexbox;<br>
+    - criar cards horizontais e verticais.
+</p>
+
+<hr>
+
+<!-- ================================ -->
+<!-- 1. AUMENTAR TAMANHO DA FONTE     -->
+<!-- ================================ -->
+
+<h2>1. Aumentar tamanho da fonte</h2>
+
+<p>
+    O tamanho da fonte do site inteiro foi aumentado dentro do seletor <code>body</code> no CSS usando: <br>
+    <code>font-size: 20px;</code>
+</p>
+
+<hr>
+
+<!-- ================================ -->
+<!-- 2. MUDAR A COR DOS LINKS         -->
+<!-- ================================ -->
+
+<h2>2. Mudar cor dos links</h2>
+
+<p>
+    No CSS, a cor dos links é controlada pelo seletor <code>a</code>:<br><br>
+
+    <code>
+    a { color: red; }
+    </code>
+</p>
+
+<p>
+    Exemplo de link estilizado:  
+    <a href="#">Clique aqui</a>
+</p>
+
+<hr>
+
+<!-- ================================ -->
+<!-- 3. FLEX – CONTAINERS             -->
+<!-- ================================ -->
+
+<h2>3. Flex – Containers</h2>
+
+<p>
+    O Flexbox foi usado para alinhar elementos lado a lado.
+    Isso é feito com a regra CSS: <code>display: flex;</code>
+</p>
+
+<h3>3.1 Card Horizontal (imagem ao lado do texto)</h3>
+
+<!-- Card modelo horizontal -->
+<div class="card-horizontal">
+    
+    <!-- Texto ao lado da imagem -->
+    <div>
+        <h3>Título do Card</h3>
+        <p>Este é um card horizontal. A imagem fica à esquerda e o texto à direita.</p>
+    </div>
+</div>
+
+<h3>3.2 Cards Verticais (um em cima do outro dentro de cada card)</h3>
+
+<!-- Container que usa FLEX para deixar cards lado a lado -->
+<div class="container">
+
+    <!-- Primeiro card vertical -->
+    <div class="card-vertical">
+                <p>Card vertical nº 1</p>
+    </div>
+
+    <!-- Segundo card vertical -->
+    <div class="card-vertical">
+        <p>Card vertical nº 2</p>
+    </div>
+
+</div>
+
+</body>
+</html>

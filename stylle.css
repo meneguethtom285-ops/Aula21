@@ -1,0 +1,88 @@
+/* 
+===========================================
+1. ESTILO GLOBAL DA PÁGINA (body)
+===========================================
+*/
+body {
+    font-size: 20px; 
+    /* Aumenta a fonte da página inteira */
+
+    background-color: #111; 
+    /* Deixa o fundo escuro para melhorar contraste */
+
+    color: #f2f2f2; 
+    /* Torna o texto mais claro (bom contraste no fundo escuro) */
+
+    font-family: Arial, sans-serif;
+    /* Define a fonte geral da página */
+}
+
+/* 
+===========================================
+2. ESTILOS DOS LINKS <a> 
+===========================================
+*/
+a {
+    color: red;
+    /* Cor normal dos links */
+}
+
+a:hover {
+    color: orange;
+    /* Cor quando o mouse passa em cima */
+}
+
+/* 
+===========================================
+3. CONTAINER FLEX PARA ORGANIZAR ITENS 
+===========================================
+*/
+.container {
+    display: flex;
+    /* Ativa o modo flexbox */
+
+    gap: 20px;
+    /* Cria espaço entre os cards */
+
+    margin-bottom: 40px;
+    /* Espaçamento inferior */
+}
+
+/* 
+===========================================
+3.1 CARD HORIZONTAL
+===========================================
+*/
+.card-horizontal {
+    display: flex;
+    /* Coloca imagem + texto um ao lado do outro */
+
+    background: #222;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.card-horizontal img {
+    width: 150px;
+    margin-right: 20px;
+    border-radius: 8px;
+}
+
+/* 
+===========================================
+3.2 CARD VERTICAL
+===========================================
+*/
+.card-vertical {
+    background: #222;
+    padding: 20px;
+    border-radius: 10px;
+    width: 180px;
+    text-align: center;
+}
+
+.card-vertical img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
